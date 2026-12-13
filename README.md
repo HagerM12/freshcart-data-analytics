@@ -61,47 +61,47 @@ Revenue and profit are recognized only for delivered orders.
 
 ### 1. Raw data and project inputs
 
-Location: [`01_Raw_Data_And_Files`](FreshCart/Batch011_HajerMohammedBabiker_Project01_FreshCart/01_Raw_Data_And_Files)
+Location: [`01_Raw_Data_And_Files`](Batch011_HajerMohammedBabiker_Project01_FreshCart/01_Raw_Data_And_Files)
 
 | File | Purpose |
 |---|---|
-| [`p1_freshcart_orders_raw.csv`](FreshCart/Batch011_HajerMohammedBabiker_Project01_FreshCart/01_Raw_Data_And_Files/p1_freshcart_orders_raw.csv) | Source dataset containing 2,657 grocery orders and 12 original fields. |
-| [`p1_products.csv`](FreshCart/Batch011_HajerMohammedBabiker_Project01_FreshCart/01_Raw_Data_And_Files/p1_products.csv) | Product master containing 36 products, categories, and unit costs. |
-| [`p1_schema.sql`](FreshCart/Batch011_HajerMohammedBabiker_Project01_FreshCart/01_Raw_Data_And_Files/p1_schema.sql) | Creates the MySQL/SQLite-compatible `orders` and `products` tables. |
-| [`p1_starter.ipynb`](FreshCart/Batch011_HajerMohammedBabiker_Project01_FreshCart/01_Raw_Data_And_Files/p1_starter.ipynb) | Starter Python notebook used to guide the cleaning and analysis process. |
-| [`LogicByte_Batch011_Project1_FreshCart_Instructions.pdf`](FreshCart/Batch011_HajerMohammedBabiker_Project01_FreshCart/01_Raw_Data_And_Files/LogicByte_Batch011_Project1_FreshCart_Instructions.pdf) | Original project brief and task requirements. |
+| [`p1_freshcart_orders_raw.csv`](Batch011_HajerMohammedBabiker_Project01_FreshCart/01_Raw_Data_And_Files/p1_freshcart_orders_raw.csv) | Source dataset containing 2,657 grocery orders and 12 original fields. |
+| [`p1_products.csv`](Batch011_HajerMohammedBabiker_Project01_FreshCart/01_Raw_Data_And_Files/p1_products.csv) | Product master containing 36 products, categories, and unit costs. |
+| [`p1_schema.sql`](Batch011_HajerMohammedBabiker_Project01_FreshCart/01_Raw_Data_And_Files/p1_schema.sql) | Creates the MySQL/SQLite-compatible `orders` and `products` tables. |
+| [`p1_starter.ipynb`](Batch011_HajerMohammedBabiker_Project01_FreshCart/01_Raw_Data_And_Files/p1_starter.ipynb) | Starter Python notebook used to guide the cleaning and analysis process. |
+| [`LogicByte_Batch011_Project1_FreshCart_Instructions.pdf`](Batch011_HajerMohammedBabiker_Project01_FreshCart/01_Raw_Data_And_Files/LogicByte_Batch011_Project1_FreshCart_Instructions.pdf) | Original project brief and task requirements. |
 
 ### 2. Cleaned and analysis-ready data
 
-Location: [`02_Cleaned_Data`](FreshCart/Batch011_HajerMohammedBabiker_Project01_FreshCart/02_Cleaned_Data)
+Location: [`02_Cleaned_Data`](Batch011_HajerMohammedBabiker_Project01_FreshCart/02_Cleaned_Data)
 
 | File | Purpose |
 |---|---|
-| [`p1_freshcart_orders_cleaned.csv`](FreshCart/Batch011_HajerMohammedBabiker_Project01_FreshCart/02_Cleaned_Data/p1_freshcart_orders_cleaned.csv) | 2,577 cleaned order records with standardized fields and no duplicate order IDs. |
-| [`p1_freshcart_orders_analysis.csv`](FreshCart/Batch011_HajerMohammedBabiker_Project01_FreshCart/02_Cleaned_Data/p1_freshcart_orders_analysis.csv) | Cleaned orders plus cost price, revenue, profit, margin percentage, and month. |
-| [`FreshCart_Working.xlsx`](FreshCart/Batch011_HajerMohammedBabiker_Project01_FreshCart/02_Cleaned_Data/FreshCart_Working.xlsx) | Excel audit, cleaning, formulas, PivotTables, and KPI analysis. |
+| [`p1_freshcart_orders_cleaned.csv`](Batch011_HajerMohammedBabiker_Project01_FreshCart/02_Cleaned_Data/p1_freshcart_orders_cleaned.csv) | 2,577 cleaned order records with standardized fields and no duplicate order IDs. |
+| [`p1_freshcart_orders_analysis.csv`](Batch011_HajerMohammedBabiker_Project01_FreshCart/02_Cleaned_Data/p1_freshcart_orders_analysis.csv) | Cleaned orders plus cost price, revenue, profit, margin percentage, and month. |
+| [`FreshCart_Working.xlsx`](Batch011_HajerMohammedBabiker_Project01_FreshCart/02_Cleaned_Data/FreshCart_Working.xlsx) | Excel audit, cleaning, formulas, PivotTables, and KPI analysis. |
 
 ### 3. Python analysis
 
-Location: [`03_Python_Analysis`](FreshCart/Batch011_HajerMohammedBabiker_Project01_FreshCart/03_Python_Analysis)
+Location: [`03_Python_Analysis`](Batch011_HajerMohammedBabiker_Project01_FreshCart/03_Python_Analysis)
 
 | File | Purpose |
 |---|---|
-| [`FreshCart_Python.ipynb`](FreshCart/Batch011_HajerMohammedBabiker_Project01_FreshCart/03_Python_Analysis/FreshCart_Python.ipynb) | Main Python notebook for cleaning, validation, calculations, aggregation, and visualization. |
-| [`01_monthly_trend.png`](FreshCart/Batch011_HajerMohammedBabiker_Project01_FreshCart/03_Python_Analysis/Python_Analysis_Results/01_monthly_trend.png) | Line chart comparing monthly revenue and profit. |
-| [`02_category_margin.png`](FreshCart/Batch011_HajerMohammedBabiker_Project01_FreshCart/03_Python_Analysis/Python_Analysis_Results/02_category_margin.png) | Horizontal bar chart comparing category profit margins. |
-| [`03_city_cancellation.png`](FreshCart/Batch011_HajerMohammedBabiker_Project01_FreshCart/03_Python_Analysis/Python_Analysis_Results/03_city_cancellation.png) | Horizontal bar chart comparing cancellation rates by city. |
-| [`freshcart_orders_clean.csv`](FreshCart/Batch011_HajerMohammedBabiker_Project01_FreshCart/03_Python_Analysis/Python_Analysis_Results/freshcart_orders_clean.csv) | Python-exported cleaned order dataset. |
-| [`freshcart_orders_analysis.csv`](FreshCart/Batch011_HajerMohammedBabiker_Project01_FreshCart/03_Python_Analysis/Python_Analysis_Results/freshcart_orders_analysis.csv) | Python-exported analysis dataset with calculated metrics. |
+| [`FreshCart_Python.ipynb`](Batch011_HajerMohammedBabiker_Project01_FreshCart/03_Python_Analysis/FreshCart_Python.ipynb) | Main Python notebook for cleaning, validation, calculations, aggregation, and visualization. |
+| [`01_monthly_trend.png`](Batch011_HajerMohammedBabiker_Project01_FreshCart/03_Python_Analysis/Python_Analysis_Results/01_monthly_trend.png) | Line chart comparing monthly revenue and profit. |
+| [`02_category_margin.png`](Batch011_HajerMohammedBabiker_Project01_FreshCart/03_Python_Analysis/Python_Analysis_Results/02_category_margin.png) | Horizontal bar chart comparing category profit margins. |
+| [`03_city_cancellation.png`](Batch011_HajerMohammedBabiker_Project01_FreshCart/03_Python_Analysis/Python_Analysis_Results/03_city_cancellation.png) | Horizontal bar chart comparing cancellation rates by city. |
+| [`freshcart_orders_clean.csv`](Batch011_HajerMohammedBabiker_Project01_FreshCart/03_Python_Analysis/Python_Analysis_Results/freshcart_orders_clean.csv) | Python-exported cleaned order dataset. |
+| [`freshcart_orders_analysis.csv`](Batch011_HajerMohammedBabiker_Project01_FreshCart/03_Python_Analysis/Python_Analysis_Results/freshcart_orders_analysis.csv) | Python-exported analysis dataset with calculated metrics. |
 
 ### 4. SQL analysis
 
-Location: [`04_SQL_Analysis`](FreshCart/Batch011_HajerMohammedBabiker_Project01_FreshCart/04_SQL_Analysis)
+Location: [`04_SQL_Analysis`](Batch011_HajerMohammedBabiker_Project01_FreshCart/04_SQL_Analysis)
 
 | File | Purpose |
 |---|---|
-| [`FreshCart_Database_Setup.sql`](FreshCart/Batch011_HajerMohammedBabiker_Project01_FreshCart/04_SQL_Analysis/FreshCart_Database_Setup.sql) | Creates and selects the `freshcart` MySQL database. |
-| [`FreshCart_SQL_Analysis.sql`](FreshCart/Batch011_HajerMohammedBabiker_Project01_FreshCart/04_SQL_Analysis/FreshCart_SQL_Analysis.sql) | Contains the six business analysis queries. |
+| [`FreshCart_Database_Setup.sql`](Batch011_HajerMohammedBabiker_Project01_FreshCart/04_SQL_Analysis/FreshCart_Database_Setup.sql) | Creates and selects the `freshcart` MySQL database. |
+| [`FreshCart_SQL_Analysis.sql`](Batch011_HajerMohammedBabiker_Project01_FreshCart/04_SQL_Analysis/FreshCart_SQL_Analysis.sql) | Contains the six business analysis queries. |
 
 The SQL output folder contains:
 
@@ -114,7 +114,7 @@ The SQL output folder contains:
 
 ### 5. Final report
 
-[`FreshCart_Report.docx`](FreshCart/Batch011_HajerMohammedBabiker_Project01_FreshCart/FreshCart_Report.docx) presents the project methodology, cleaning decisions, findings, limitations, recommendations, and validation results.
+[`FreshCart_Report.docx`](Batch011_HajerMohammedBabiker_Project01_FreshCart/FreshCart_Report.docx) presents the project methodology, cleaning decisions, findings, limitations, recommendations, and validation results.
 
 ## Analysis Method
 
